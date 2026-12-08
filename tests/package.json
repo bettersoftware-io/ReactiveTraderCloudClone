@@ -50,7 +50,7 @@
     "@rtc/server": "workspace:*",
     "@rtc/shared": "workspace:*",
     "rxjs": "^7.8",
-    "ws": "^8.21.0"
+    "ws": "^8.23.1"
   },
   "devDependencies": {
     "@cucumber/cucumber": "^13.0.0",
