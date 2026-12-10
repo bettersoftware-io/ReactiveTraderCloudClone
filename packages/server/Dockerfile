@@ -8,7 +8,7 @@
 # on linux/amd64 (Fly) and linux/arm64 (a local build on Apple silicon) alike.
 # Renovate's docker manager bumps a pinned digest like any other dependency,
 # behind the same 24h cooldown. (OpenSSF Scorecard PinnedDependencies; ADR-007.)
-FROM node:26-slim@sha256:e6bedef217677b276c591795e169840edd9096dbf13f29df8ef8d1856b8820bc
+FROM node:26-slim@sha256:d1bc497dd8ceb2b022365a924f667bca16d1cfe64079911ede70f426a8346818
 
 ENV COREPACK_ENABLE_DOWNLOAD_PROMPT=0
 WORKDIR /app
